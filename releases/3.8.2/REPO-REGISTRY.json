@@ -1,0 +1,11 @@
+{
+  "version": "3.8.2",
+  "skill_package_version": "3.8.2",
+  "production_core_version": "3.6.1",
+  "asset_ref": "a8627a131ae86ee43c7f3e678c5f46c5f372fbd4",
+  "release_path": "releases/3.8.2/",
+  "entrypoint": "scripts/run_pipeline_v3_6_1.py",
+  "base_package": "3.8.1",
+  "knowledge_snapshot": "2026-12-02.2",
+  "public_scope": "Generic runtime overlay, synthetic tests and contracts."
+}
